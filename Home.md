@@ -11,3 +11,4 @@ Here are links to a few of the popular libraries:
 	Gauge.js -  https://github.com/bernii/gauge.js 
 	DataTables -  https://datatables.net
 
+https://github.com/MarkPartlett/dashboardcharts/wiki/Donate
